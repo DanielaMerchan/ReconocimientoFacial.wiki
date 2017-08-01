@@ -14,6 +14,19 @@ Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
 * Os: Módulo para manipular nombres de imagen y directorio.
 * Image: Utilizado para lectura en escala de grises.
 * Numpy: Las imágenes son almacenadas en matrices numpy.
+** Código para la captura de foto
+´´´´
+import picamera
+from datetime import datetime
+import numpy as np
+import cv2
+import pylab
+
+hora = datetime.now().strftime('%H:%M:%S.%f')[:-3]
+camara = picamera.PiCamera()
+camara.capture(hora + ".jpg")
+camara.close()
+´´´´
 ### Entrenamiento con base de datos 
 bla bla bla 
 ### Test de reconocimiento 
