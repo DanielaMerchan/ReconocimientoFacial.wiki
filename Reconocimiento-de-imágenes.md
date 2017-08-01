@@ -9,7 +9,11 @@ Todos los modelos de reconocimiento facial en OpenCV se derivan de la clase base
 > Para realizar el proyecto se deben tener conocimientos básicos de python y de la minicomputadora Raspberry pi 3
 # Programa de reconocimiento de imágenes 
 ### Captura de fotos 
-bla bla bla
+Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
+* Cv2: Módulo de OpenCV que contiene las funciones para detección y reconocimiento de rostros.
+* Os: Módulo para manipular nombres de imagen y directorio.
+* Image: Utilizado para lectura en escala de grises.
+* Numpy: Las imágenes son almacenadas en matrices numpy.
 ### Entrenamiento con base de datos 
 bla bla bla 
 ### Test de reconocimiento 
