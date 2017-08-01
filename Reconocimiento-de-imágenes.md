@@ -1,4 +1,3 @@
-# Reconocimiento de imágenes
 Se realiza el reconocimiento de imágenes en una Raspberry Pi 3, a través de la biblioteca Face recognizer de Open CV.
 <br> Primero se capturan todas las fotos, segundo, se entrena con la BD de dichas fotos, dejando una para las pruebas, finalmente se realiza el reconocimiento de las imágenes, teniendo como respuesta un porcentaje de reconocimiento.
 # Open CV
@@ -8,6 +7,7 @@ Open CV es una biblioteca de visión artificial multiplataforma, se centra en el
 Todos los modelos de reconocimiento facial en OpenCV se derivan de la clase base abstracta FaceRecognizer, esta proporciona un acceso unificado a todos los algoritmos de reconocimiento de cara en OpenCV.
 <br> Más info. [Face Recognizer](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_api.html#)
 > Para realizar el proyecto se deben tener conocimientos básicos de python y de la minicomputadora Raspberry pi 3
+# Programa de reconocimiento de imágenes 
 ### Captura de fotos 
 bla bla bla
 ### Entrenamiento con base de datos 
