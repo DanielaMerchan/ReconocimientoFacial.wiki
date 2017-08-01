@@ -4,4 +4,15 @@ Se realiza el reconocimiento de imágenes en una Raspberry Pi 3, a través de la
 # Open CV
 Open CV es una biblioteca de visión artificial multiplataforma, se centra en el procesamiento de imágenes en tiempo real e incluye implementaciones libres de patentes de los últimos algoritmos de visión computarizada.
 <br> Más info. [Open CV](http://opencv.org/)
-<br>
+# Face Recognizer
+Todos los modelos de reconocimiento facial en OpenCV se derivan de la clase base abstracta FaceRecognizer, esta proporciona un acceso unificado a todos los algoritmos de reconocimiento de cara en OpenCV.
+<br> Más info. [Face Recognizer](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_api.html#)
+> Para realizar el proyecto se deben tener conocimientos básicos de python y de la minicomputadora Raspberry pi 3
+### Captura de fotos 
+bla bla bla
+### Entrenamiento con base de datos 
+bla bla bla 
+### Test de reconocimiento 
+bla bla bla
+## Conclusión
+bla bla bla
