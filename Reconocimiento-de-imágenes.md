@@ -1,4 +1,5 @@
 > Se realiza el reconocimiento de imágenes en una Raspberry Pi 3, a través de la biblioteca Face recognizer de Open CV. 
+
 <br>Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
 * Cv2: Módulo de OpenCV que contiene las funciones para detección y reconocimiento de rostros.
 * Os: Módulo para manipular nombres de imagen y directorio.
