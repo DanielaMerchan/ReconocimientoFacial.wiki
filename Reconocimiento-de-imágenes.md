@@ -12,8 +12,10 @@ Open CV es una biblioteca de visión artificial multiplataforma, se centra en el
 #### Face Recognizer
 Todos los modelos de reconocimiento facial en OpenCV se derivan de la clase base abstracta FaceRecognizer, esta proporciona un acceso unificado a todos los algoritmos de reconocimiento de cara en OpenCV.
 <br> Más info. [Face Recognizer](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_api.html#)
-> Para realizar el proyecto se deben tener conocimientos básicos de python y de la minicomputadora Raspberry pi 3
+> Para realizar el proyecto se deben tener conocimientos básicos de python y de la minicomputadora Raspberry pi 3.
+
 La BD para este proyecto fueron realizadas por los autores del mismo: AC (Alberto Ceballos), EDMC (Elízabeth Daniela Merchán Cardoza) y BPC (Brenda Parra del Campo).
+#### Procedimiento
 1. Se generó la base de datos con las caras de los integrantes del equipo de trabajo (AC, EDMC y BPC) con distintas emociones: (happy, sad, bored, etc).
 * La base de datos se integró por tres fotos por tres emociones, una para cada integrante del equipo, las emociones fueron: feliz, triste y aburrido, en formato .jpg. La nomenclatura utilizada para almacenar cada foto fue: Sujeto<numero>.<expresión_facial>, por ejemplo Subject01.happy
 
@@ -86,14 +88,13 @@ for fn in os.listdir(ruta):
                 c=c+1
 print "Archivos renombrados"
 print c
-
 ``````
 Ejemplo de capturas tomadas para el proyecto
-<br>
+<br> Expresión Happy
 ![Extensión Happy](https://github.com/DanielaMerchan/ReconocimientoFacial/blob/master/subject01.jpg)
-<br>
+<br> Expresión Boring
 ![Extensión Boring](https://github.com/DanielaMerchan/ReconocimientoFacial/blob/master/subject02.jpg)
-<br>
+<br> Expresión Sad
 ![Extensión Sad](https://github.com/DanielaMerchan/ReconocimientoFacial/blob/master/subject03.jpg)
 ### Entrenamiento con base de datos 
 > Se utilizó como guía la BD encontrada en el siguiente enlace:
