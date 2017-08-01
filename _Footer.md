@@ -1,5 +1,5 @@
 ## Realizado por:
-#### Ceballos Alberto
+Ceballos Alberto
 #### Merchán Cardoza Elízabeth Daniela
 #### Parra del Campo Brenda
 <br>Maestría en Computación Aplicada - Cómputo de alto desempeño
