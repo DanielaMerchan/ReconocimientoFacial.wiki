@@ -1,13 +1,13 @@
 > Se realiza el reconocimiento de imágenes en una Raspberry Pi 3, a través de la biblioteca Face recognizer de Open CV. 
-Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
+<br>Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
 * Cv2: Módulo de OpenCV que contiene las funciones para detección y reconocimiento de rostros.
 * Os: Módulo para manipular nombres de imagen y directorio.
 * Image: Utilizado para lectura en escala de grises.
 * Numpy: Las imágenes son almacenadas en matrices numpy.
 #### Open CV
 Open CV es una biblioteca de visión artificial multiplataforma, se centra en el procesamiento de imágenes en tiempo real e incluye implementaciones libres de patentes de los últimos algoritmos de visión computarizada.
-<br> Instalación de Open CV en la Raspi [Instalación de OpenCV](https://geekytheory.com/opencv-en-linux)
 <br> Más info. [Open CV](http://opencv.org/)
+<br> Instalación de Open CV en la Raspi [Instalación de OpenCV](https://geekytheory.com/opencv-en-linux)
 #### Face Recognizer
 Todos los modelos de reconocimiento facial en OpenCV se derivan de la clase base abstracta FaceRecognizer, esta proporciona un acceso unificado a todos los algoritmos de reconocimiento de cara en OpenCV.
 <br> Más info. [Face Recognizer](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_api.html#)
@@ -97,7 +97,7 @@ Ejemplo de capturas tomadas para el proyecto
 ### Entrenamiento con base de datos 
 > Se utilizó como guía la BD encontrada en el siguiente enlace:
 [Reconocimiento facial usando Python y Open CV](http://hanzratech.in/2015/02/03/face-recognition-using-opencv.html)
-Luego de ejecutar varias veces el código anterior para las capturas de fotos y tener una BD de fotos con mínimo 5 expresiones (triste, enojado, feliz, aburrido, sorprendido, entre otros) se realiza el entrenamiento.
+<br>Luego de ejecutar varias veces el código anterior para las capturas de fotos y tener una BD de fotos con mínimo 5 expresiones (triste, enojado, feliz, aburrido, sorprendido, entre otros) se realiza el entrenamiento.
  
 `````
 #!/usr/bin/python
