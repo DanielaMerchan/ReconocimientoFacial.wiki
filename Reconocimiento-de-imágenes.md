@@ -90,11 +90,11 @@ print "Archivos renombrados"
 print c
 ``````
 Ejemplo de capturas tomadas para el proyecto
-<br> Expresión Happy
+<br> Expresión Happy <br>
 ![Extensión Happy](https://github.com/DanielaMerchan/ReconocimientoFacial/blob/master/subject01.jpg)
-<br> Expresión Boring
+<br> Expresión Boring <br>
 ![Extensión Boring](https://github.com/DanielaMerchan/ReconocimientoFacial/blob/master/subject02.jpg)
-<br> Expresión Sad
+<br> Expresión Sad <br>
 ![Extensión Sad](https://github.com/DanielaMerchan/ReconocimientoFacial/blob/master/subject03.jpg)
 ### Entrenamiento con base de datos 
 > Se utilizó como guía la BD encontrada en el siguiente enlace:
