@@ -1,23 +1,24 @@
-Se realiza el reconocimiento de imágenes en una Raspberry Pi 3, a través de la biblioteca Face recognizer de 
-# Programa de reconocimiento de imágenes 
-Open CV.
-<br> Primero se capturan todas las fotos, segundo, se entrena con la BD de dichas fotos, dejando una para las pruebas, finalmente se realiza el reconocimiento de las imágenes, teniendo como respuesta un porcentaje de reconocimiento.
-## Open CV
+> Se realiza el reconocimiento de imágenes en una Raspberry Pi 3, a través de la biblioteca Face recognizer de Open CV. 
+Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
+* Cv2: Módulo de OpenCV que contiene las funciones para detección y reconocimiento de rostros.
+* Os: Módulo para manipular nombres de imagen y directorio.
+* Image: Utilizado para lectura en escala de grises.
+* Numpy: Las imágenes son almacenadas en matrices numpy.
+#### Open CV
 Open CV es una biblioteca de visión artificial multiplataforma, se centra en el procesamiento de imágenes en tiempo real e incluye implementaciones libres de patentes de los últimos algoritmos de visión computarizada.
 <br> Instalación de Open CV en la Raspi [Instalación de OpenCV](https://geekytheory.com/opencv-en-linux)
 <br> Más info. [Open CV](http://opencv.org/)
-## Face Recognizer
+#### Face Recognizer
 Todos los modelos de reconocimiento facial en OpenCV se derivan de la clase base abstracta FaceRecognizer, esta proporciona un acceso unificado a todos los algoritmos de reconocimiento de cara en OpenCV.
 <br> Más info. [Face Recognizer](http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_api.html#)
 > Para realizar el proyecto se deben tener conocimientos básicos de python y de la minicomputadora Raspberry pi 3
-## Codificación 
-1. Se generó la base de datos con las caras de los integrantes del equipo de trabajo (Daniela, Alberto y Brenda) con distintas emociones: (happy, sad, bored, etc).
-* La base de datos se integró por tres fotos por tres emociones, una para cada integrante del equipo, las emociones fueron: feliz, triste y aburrido, en formato .jpg. La nomenclatura utilizada para almacenar cada foto fue: 
-Sujeto<numero>.<expresión_facial>, por ejemplo Subject01.happy
+La BD para este proyecto fueron realizadas por los autores del mismo: AC (Alberto Ceballos), EDMC (Elízabeth Daniela Merchán Cardoza) y BPC (Brenda Parra del Campo).
+1. Se generó la base de datos con las caras de los integrantes del equipo de trabajo (AC, EDMC y BPC) con distintas emociones: (happy, sad, bored, etc).
+* La base de datos se integró por tres fotos por tres emociones, una para cada integrante del equipo, las emociones fueron: feliz, triste y aburrido, en formato .jpg. La nomenclatura utilizada para almacenar cada foto fue: Sujeto<numero>.<expresión_facial>, por ejemplo Subject01.happy
 
 2. Posteriormente se ejecutó el programa para detectar solo las caras en las imágenes de la base de dato y utilizarlas para entrenar el reconocimiento de caras.
-* El reconocimiento de cara se realizó con la librería OpenCv mediante la utilería cascada de Haar localizada en el directorio </data/haarcascades> utilizando <haarcascade_frontalface_default.xml
-* Quedando codificado como 
+* El reconocimiento de cara se realizó con la librería OpenCV mediante la utilería cascada de Haar localizada en el directorio </data/haarcascades> utilizando <haarcascade_frontalface_default.xml
+* Quedando codificado como:
 2.1. CascadePath = “haarcascade_frontalface_default.xml”
 2.2. FaceCascade = cv2.CascadeClassifier(cascadePath);
 
@@ -27,22 +28,14 @@ Sujeto<numero>.<expresión_facial>, por ejemplo Subject01.happy
 * Mediante la función <get_images_and_labels> se prepararon las imágenes en el conjunto de entrenamiento
 * Haciendo uso de la función <FaceRecognizer.train> en donde se solicita dos parámetros: las imágenes de las caras y las etiquetas asignadas a las mismas, siendo el número asignado al tomar la foto.
 
-
 3. Finalmente se ejecuta el programa para realizar la prueba de reconocimiento de cara para reconocer las caras para las que fue entrenado.
 * Con la función recognizer.train(images, np.array(labels) se añadieron todos los nombres de imagen con la extensión del tipo de emoción por ejemplo .sad en una lista de image_paths, despúes cada imagen de la lista fue leída en formato de escala de grises y es allí donde se detecta la cara.
 * Nuevamente con <FaceRecognizer.predict> se asigna mediante la función <nbr_predicted> el nivel de confianza obtenido gracias al valor devuelto de la función <predict_image[imagen correspondiente]> en donde existe una comparación entre el nbr_predicted contra el nbr_actual, la nbr_actual se extrae utilizando el módulo os.
 * Finalmente, al ejecutar el programa de pruebas, muestra el número de sujeto, así como el valor de confianza en una escala de 0.0 al 100%, en donde el valor más alto indica el reconocimiento perfecto.
 
-### Captura de fotos 
-Para el reconocimiento facial se utilizaron las siguientes librerías en Python:
-* Cv2: Módulo de OpenCV que contiene las funciones para detección y reconocimiento de rostros.
-* Os: Módulo para manipular nombres de imagen y directorio.
-* Image: Utilizado para lectura en escala de grises.
-* Numpy: Las imágenes son almacenadas en matrices numpy.
 ### Código completo para reconocimiento de rostros
-La BD para este proyecto fueron realizadas por los autores del mismo: AC, EDMC, BPC. 
 <br> Cada persona debe tomarse varias fotos con diferentes expresiones, si se tienen varias expresiones el porcentaje de reconocimiento será mayor que con una BD de pocas expresiones. 
-<br>En el código se solicita el nombre y el tipo de expresión (extensión), ambos datos se concatenan con un ".jpg" que será el nombre con el que se guardará la foto.
+<br> En el código se solicita el nombre y el tipo de expresión (extensión), ambos datos se concatenan con un ".jpg" que será el nombre con el que se guardará la foto.
 > Para reconocer correctamente el rostro la persona debe estar totalmente de frente a la cámara de la Raspi, de lo contrario puede no reconocer bien la cara y no asignarle ningún dato a la matriz que se generará.
 
 `````
